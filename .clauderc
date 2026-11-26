@@ -10,6 +10,6 @@ function claude() {
     dir="$(dirname "$dir")"
   done
   [[ -z "$configDir" ]] && configDir="$HOME/.claude"
-  printf "\e[1;36mCLAUDE_CONFIG_DIR=%s\e[0m\n" "$configDir"
+  printf "\e[1;36mRunning claude via bash-wizard wrapper function with CLAUDE_CONFIG_DIR=%s\e[0m\n" "$configDir"
   CLAUDE_CONFIG_DIR="$configDir" command claude "$@"
 }

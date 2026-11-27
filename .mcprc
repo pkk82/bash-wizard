@@ -1,0 +1,2 @@
+# mcp-inspector - npx @modelcontextprotocol/inspector
+alias mcp-inspector='npx @modelcontextprotocol/inspector'

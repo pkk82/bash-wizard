@@ -685,6 +685,10 @@ To automatically update the README.md file with the latest aliases and functions
     # display latest (non beta) version of maven plugin
     mvn-latest-plugin-version <plugin>
 
+### MCP
+    # npx @modelcontextprotocol/inspector
+    mcp-inspector
+
 ### OPENSSL
     # generate a CA certificate and an encrypted private key (openssl prompts for the passphrase), optionally limited to the given names
     openssl-generate-certificate <name> <subject> [name-constraints]
